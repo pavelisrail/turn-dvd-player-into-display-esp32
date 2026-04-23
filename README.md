@@ -14,7 +14,9 @@ The current firmware includes:
 
 This repo is designed to be general. The tested example hardware is a Toshiba `SD-P1707SE`, but the same approach applies to other portable DVD players that have a working composite `AV IN` path.
 
-![Toshiba example unit](docs/images/toshiba-example.jpg)
+Live weather mode on the DVD screen while probing the composite AV line on the bench:
+
+![Oscilloscope demo with weather mode](docs/images/demo-oscilloscope-weather.jpg)
 
 ## Why This Approach Works
 
@@ -33,7 +35,11 @@ If it does **not** have composite `AV IN`, this repo is not a drop-in solution.
 
 ## Gallery
 
-Reference hardware build using the Toshiba example unit:
+Final assembled example unit running the weather mode:
+
+![Final weather display](docs/images/final-weather-display.jpg)
+
+Reference hardware build using the Toshiba example unit with the case open during wiring:
 
 ![Internal layout](docs/images/project-overview.jpg)
 
