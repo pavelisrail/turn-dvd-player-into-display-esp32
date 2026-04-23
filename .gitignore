@@ -1,0 +1,11 @@
+.pio/
+.codex
+.vscode/
+private_media/
+
+*.bin
+*.elf
+*.map
+
+__pycache__/
+.DS_Store
